@@ -4,13 +4,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <title>HTML Links</title>
 </head>
 
 <body>
+
   <h1>HTML Links</h1>
-	<p>Let's get into world of <a href="https://www.codingal.com/">Coding.</a></p>
+
+  <p>Click here to learn <a href="https://www.w3schools.com/">HTML and Coding.</a></p>
 
 </body>
 
